@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<title>Daybreak</title>
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icon-192.png">
+<meta name="theme-color" content="#eef0f4">
+<link rel="stylesheet" href="/app.css">
+<script>document.documentElement.classList.add('m-enter');</script>
+</head>
+<body>
+<header>
+  <div class="hello">
+    <p><span id="date"></span><span class="wx" id="weather" hidden></span></p>
+  </div>
+  <div class="phase" id="phase" aria-label="專案時程"></div>
+</header>
+
+<main class="grid">
+  <section class="w daily" style="--i:0">
+    <h2><span class="ic" style="background:var(--purple)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><path d="M12 19v3"/></svg></span>今天 daily 要講的<span class="soon" id="soon"></span><span class="stale" data-stale="daily" hidden></span><button class="done-btn" id="done-btn">講完了</button></h2>
+    <div class="body" id="daily-body"></div>
+  </section>
+
+  <section class="w lunch" style="--i:2">
+    <h2><span class="ic" style="background:var(--orange)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg></span>午餐<span class="stale" data-stale="lunch" hidden></span><span class="tabs" id="lunch-tabs" role="tablist" aria-label="選擇星期"></span><button class="all-btn" id="lunch-all" hidden>看全部</button></h2>
+    <div class="body" id="lunch-body"></div>
+  </section>
+
+  <section class="w todo" style="--i:3">
+    <h2><span class="ic" style="background:var(--green)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/><path d="M13 6h8"/><path d="M13 12h8"/><path d="M13 18h8"/></svg></span>待辦<span class="count" id="todo-count"></span><button class="back-btn" id="back-btn">再看一次 daily</button></h2>
+    <div class="list" id="todo-list"></div>
+    <div class="hint" id="todo-hint" hidden>daily 的「今天預計」講完後會加進來</div>
+    <input class="add" id="todo-add" placeholder="新增待辦，按 Enter" maxlength="200">
+  </section>
+
+  <section class="w mr" style="--i:4">
+    <h2><span class="ic brand"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#FC6D26" d="m23.6 9.593-.033-.086L20.3.98a.851.851 0 0 0-.336-.405.875.875 0 0 0-1 .054.875.875 0 0 0-.29.44L16.47 7.818H7.537L5.333 1.07a.857.857 0 0 0-.29-.441.875.875 0 0 0-1-.054.859.859 0 0 0-.336.405L.433 9.502l-.032.086a6.066 6.066 0 0 0 2.012 7.01l.01.009.03.021 4.977 3.727 2.462 1.863 1.5 1.132a1.008 1.008 0 0 0 1.22 0l1.499-1.132 2.461-1.863 5.006-3.75.013-.01a6.068 6.068 0 0 0 2.01-7.002z"/></svg></span>Merge Request<span class="stale" data-stale="mrs" hidden></span><span class="count" id="mr-count"></span></h2>
+    <div class="body" id="mr-body"></div>
+  </section>
+
+  <section class="w leave" style="--i:5">
+    <h2><span class="ic" style="background:var(--teal)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/><path d="m14 14-4 4"/><path d="m10 14 4 4"/></svg></span>請假<span class="stale" data-stale="leave" hidden></span></h2>
+    <div class="body" id="leave-body"></div>
+  </section>
+
+  <section class="w news" style="--i:6">
+    <h2><span class="ic" style="background:var(--blue)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg></span>公司消息<span class="stale" data-stale="news" hidden></span><span class="count" id="news-count"></span></h2>
+    <div class="body" id="news-body"></div>
+  </section>
+</main>
+
+<dialog class="lunch-dlg" id="lunch-dlg" aria-labelledby="lunch-dlg-title">
+  <div class="dlg-head"><h2 id="lunch-dlg-title">本週午餐</h2><span class="dlg-sub" id="lunch-dlg-sub"></span><button class="dlg-x" id="lunch-dlg-x" aria-label="關閉">×</button></div>
+  <div id="lunch-dlg-body"></div>
+</dialog>
+
+<footer><span id="updated"></span><button id="refresh-btn">重新整理</button></footer>
+<script src="/app.js"></script>
+</body>
+</html>

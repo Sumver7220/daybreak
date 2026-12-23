@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "kind": "notice",
+      "title": "系統維護通知",
+      "date": "2026-12-16",
+      "url": "https://intranet.example.com/news/1"
+    },
+    {
+      "kind": "forum",
+      "title": "（售）人體工學椅",
+      "date": "2026-12-15",
+      "url": "https://intranet.example.com/news/2"
+    },
+    {
+      "kind": "notice",
+      "title": "系統維護通知",
+      "date": "2026-12-16",
+      "url": "https://intranet.example.com/news/1"
+    }
+  ],
+  "holidays": [
+    "2026-12-31"
+  ]
+}

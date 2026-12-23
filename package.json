@@ -1,0 +1,22 @@
+{
+  "name": "daybreak",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node src/server.ts",
+    "demo": "node src/server.ts --demo",
+    "test": "node --test \"test/**/*.test.ts\"",
+    "typecheck": "tsc --noEmit",
+    "daily-job": "node scripts/daily-job.ts",
+    "check": "node scripts/doctor.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "typescript": "^5.9.3"
+  },
+  "description": "每天早上自動打開的工作晨報：daily 提詞、待辦、MR、午餐、請假、消息、天氣、時程"
+}

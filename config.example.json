@@ -1,0 +1,39 @@
+{
+  "port": 4680,
+  "demo": true,
+  "milestones": {
+    "devStart": "2026-12-01",
+    "devEnd": "2026-12-23",
+    "qaStart": "2026-12-24",
+    "qaEnd": "2026-12-29",
+    "bufferStart": "2026-12-30",
+    "bufferEnd": "2026-12-31"
+  },
+  "dailyTime": "09:40",
+  "autoSwitchTime": "10:00",
+  "autoRefreshMinutes": 30,
+  "fetchTime": "08:30",
+  "workHours": {
+    "start": "09:00",
+    "end": "18:00"
+  },
+  "weatherFallback": {
+    "lat": 25.033,
+    "lon": 121.5654,
+    "label": "台北"
+  },
+  "sources": {
+    "lunch": "",
+    "leave": "",
+    "news": ""
+  },
+  "gitlabHost": "gitlab.com",
+  "gitlabUser": "",
+  "botBranchPrefix": "renovate/",
+  "holidayDatasetUrl": "https://data.gov.tw/api/v2/rest/dataset/14718",
+  "claudeMemDb": "~/.claude-mem/claude-mem.db",
+  "workRepoRoots": [],
+  "personalProjects": [
+    "daybreak"
+  ]
+}

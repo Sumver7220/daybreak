@@ -1,0 +1,108 @@
+{
+  "days": [
+    {
+      "date": "2026-12-14",
+      "rows": [
+        {
+          "category": "主菜",
+          "dishes": [
+            "蔥燒豆腐燉肉"
+          ]
+        },
+        {
+          "category": "副菜",
+          "dishes": [
+            "玉米炒蛋"
+          ]
+        },
+        {
+          "category": "其他",
+          "dishes": [
+            "生菜沙拉"
+          ]
+        },
+        {
+          "category": "甜湯",
+          "dishes": [
+            "紅豆湯"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "rows": [
+        {
+          "category": "主菜",
+          "dishes": [
+            "檸檬香煎雞排"
+          ]
+        },
+        {
+          "category": "青菜",
+          "dishes": [
+            "清炒菠菜"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "rows": [
+        {
+          "category": "主菜",
+          "dishes": [
+            "味噌烤鯖魚"
+          ]
+        },
+        {
+          "category": "湯品",
+          "dishes": [
+            "玉米濃湯"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "rows": [
+        {
+          "category": "主菜",
+          "dishes": [
+            "三杯雞"
+          ]
+        },
+        {
+          "category": "副菜",
+          "dishes": [
+            "番茄炒蛋"
+          ]
+        },
+        {
+          "category": "副菜",
+          "dishes": [
+            "滷海帶"
+          ]
+        },
+        {
+          "category": "副食",
+          "dishes": [
+            "南瓜燉飯"
+          ]
+        },
+        {
+          "category": "湯品",
+          "dishes": [
+            ""
+          ]
+        },
+        {
+          "category": "水果",
+          "dishes": [
+            "芭樂"
+          ]
+        }
+      ]
+    }
+  ]
+}

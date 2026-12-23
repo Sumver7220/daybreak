@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- S-03：每天 8:30 執行，睡眠錯過時醒來補跑，登入時也執行 -->
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>dev.daybreak.daily</string>
+  <key>ProgramArguments</key>
+  <array><string>__NODE__</string><string>__ROOT__/scripts/daily-job.ts</string></array>
+  <key>WorkingDirectory</key><string>__ROOT__</string>
+  <key>EnvironmentVariables</key>
+  <dict><key>PATH</key><string>__PATH__</string></dict>
+  <key>RunAtLoad</key><true/>
+  <key>StartCalendarInterval</key>
+  <dict><key>Hour</key><integer>__HOUR__</integer><key>Minute</key><integer>__MINUTE__</integer></dict>
+  <key>StandardOutPath</key><string>__LOGS__/daily.log</string>
+  <key>StandardErrorPath</key><string>__LOGS__/daily.log</string>
+</dict>
+</plist>
