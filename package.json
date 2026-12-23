@@ -18,5 +18,5 @@
     "@types/node": "^24.19.5",
     "typescript": "^5.9.3"
   },
-  "description": "每天早上自動打開的工作晨報：daily 提詞、待辦、MR、午餐、請假、消息、天氣、時程"
+  "description": "自己上班用的晨報 dashboard（個人專案）"
 }
